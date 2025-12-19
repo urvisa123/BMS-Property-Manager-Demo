@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Generate &amp; Share Reports</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2563EB",
+              "secondary": "#10B981",
+              "accent": "#F59E0B",
+              "success": "#22C52E",
+              "warning": "#F59E0B",
+              "error": "#EF4444",
+              "background-light": "#F9FAFB",
+              "background-dark": "#1F2937",
+              "text-primary-light": "#111827",
+              "text-primary-dark": "#F9FAFB",
+              "text-secondary-light": "#6B7280",
+              "text-secondary-dark": "#9CA3AF",
+              "border-light": "#E5E7EB",
+              "border-dark": "#374151"
+            },
+            fontFamily: {
+              "display": ["Public Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-primary-light dark:text-text-primary-dark">
+<div class="relative flex h-auto min-h-screen w-full">
+<aside class="flex flex-col w-64 p-4 bg-white dark:bg-background-dark border-r border-border-light dark:border-border-dark">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Profile picture of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBRFbOGuL8PE94MNU-du1tp4Vq1cXQGbZjVV1K3QQGAbzYAZWqXPYKoqzD51qg0A7yvqZqSoH8lDtsnlug_xd2LQlpTrsCwLiompI9W16x_buHd7yWjFrhTM6lyRBy_SNZ7ZoTZX1SmD6jjglE8pE7HQNfgbi46sLB2lLCUxMknc3ryTUe8kTakwW0lJt2bnpYjIpqtwAwzbDFsev8DKObz6W7WWcQmsr4lAhJiuKuHHtyPeLngVgaf-q-95jBtFMbsx4539iNA1Gw");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal">Jane Doe</h1>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Property Manager</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">dashboard</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">build</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Work Orders</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">groups</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Tenants</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">apartment</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Properties</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+<p class="text-primary text-sm font-bold leading-normal">Reports</p>
+</a>
+</nav>
+</div>
+<div class="mt-auto flex flex-col gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Create New Report</span>
+</button>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">settings</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Settings</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">help</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Help</p>
+</a>
+</div>
+</div>
+</aside>
+<main class="flex-1 p-8 overflow-y-auto">
+<div class="max-w-7xl mx-auto">
+<header class="mb-6">
+<h1 class="text-text-primary-light dark:text-text-primary-dark text-4xl font-black leading-tight tracking-[-0.033em]">Generate &amp; Share Reports</h1>
+<p class="text-text-secondary-light dark:text-text-secondary-dark mt-2">Generate, preview, and share reports for inspections and work orders.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-1 space-y-6">
+<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-border-light dark:border-border-dark">
+<h2 class="text-lg font-bold text-text-primary-light dark:text-text-primary-dark mb-4">Select Report</h2>
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1" for="report-type">Report Type</label>
+<select class="w-full form-select rounded-lg bg-white dark:bg-border-dark border-border-light dark:border-border-dark focus:ring-primary focus:border-primary" id="report-type">
+<option>Inspection Report</option>
+<option>Work Order Summary</option>
+<option>Financial Statement</option>
+<option>Lease Agreement</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1" for="property-unit">Property / Unit</label>
+<select class="w-full form-select rounded-lg bg-white dark:bg-border-dark border-border-light dark:border-border-dark focus:ring-primary focus:border-primary" id="property-unit">
+<option>All Properties</option>
+<option>Bldg A - Unit 402</option>
+<option>Bldg C - Unit 101</option>
+<option>Bldg B - Unit 205</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1" for="date-range">Date Range</label>
+<input class="w-full form-input rounded-lg bg-white dark:bg-border-dark border-border-light dark:border-border-dark focus:ring-primary focus:border-primary" id="date-range" type="date"/>
+</div>
+<button class="w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined mr-2 text-base">search</span>
+<span class="truncate">Find Report</span>
+</button>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-border-light dark:border-border-dark">
+<h2 class="text-lg font-bold text-text-primary-light dark:text-text-primary-dark mb-4">Sharing Options</h2>
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1" for="email-to">Email to Tenant/Owner</label>
+<input class="w-full form-input rounded-lg bg-white dark:bg-border-dark border-border-light dark:border-border-dark placeholder:text-text-secondary-light/70 dark:placeholder:text-text-secondary-dark/70 focus:ring-primary focus:border-primary" id="email-to" placeholder="e.g., tenant@email.com, owner@email.com" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1" for="email-message">Custom Message (Optional)</label>
+<textarea class="w-full form-textarea rounded-lg bg-white dark:bg-border-dark border-border-light dark:border-border-dark placeholder:text-text-secondary-light/70 dark:placeholder:text-text-secondary-dark/70 focus:ring-primary focus:border-primary" id="email-message" placeholder="Please find the attached report..." rows="4"></textarea>
+</div>
+<button class="w-full flex items-center justify-center gap-x-2 h-10 rounded-lg bg-secondary text-white text-sm font-bold leading-normal">
+<span class="material-symbols-outlined text-base">send</span>
+<span>Send Email</span>
+</button>
+<button class="w-full flex items-center justify-center gap-x-2 h-10 rounded-lg bg-white dark:bg-border-dark border border-border-light dark:border-transparent text-sm font-medium hover:bg-gray-50 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined text-base">save</span>
+<span>Save to Property Documents</span>
+</button>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2">
+<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-border-light dark:border-border-dark h-full flex flex-col">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-lg font-bold text-text-primary-light dark:text-text-primary-dark">Instant PDF Generation Preview</h2>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center gap-x-2 h-9 rounded-lg bg-white dark:bg-border-dark px-4 text-sm font-medium leading-normal border border-border-light dark:border-transparent hover:bg-gray-50 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined text-base">download</span>
+<span>Export</span>
+</button>
+<button class="flex items-center justify-center gap-x-2 h-9 rounded-lg bg-white dark:bg-border-dark px-4 text-sm font-medium leading-normal border border-border-light dark:border-transparent hover:bg-gray-50 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined text-base">share</span>
+<span>Share</span>
+</button>
+</div>
+</div>
+<div class="flex-1 bg-gray-100 dark:bg-gray-800 rounded-lg p-6 border border-border-light dark:border-border-dark flex items-center justify-center text-center">
+<div class="text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined text-6xl">picture_as_pdf</span>
+<p class="mt-2 font-medium">Inspection Report - Bldg A, Unit 402.pdf</p>
+<p class="text-sm">Report preview will be generated here.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

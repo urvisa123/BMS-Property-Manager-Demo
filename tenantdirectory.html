@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tenant Directory - Building Management System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2563EB",
+                        "secondary": "#10B981",
+                        "accent": "#F59E0B",
+                        "success": "#22C52E",
+                        "warning": "#F59E0B",
+                        "error": "#EF4444",
+                        "background-light": "#F9FAFB",
+                        "background-dark": "#1F2937",
+                        "text-primary": "#111827",
+                        "text-secondary": "#6B7280",
+                        "border-light": "#E5E7EB",
+                        "border-dark": "#374151"
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-primary dark:text-gray-200">
+<div class="relative flex min-h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex w-64 flex-col border-r border-border-light dark:border-border-dark bg-white dark:bg-gray-800">
+<div class="flex h-full min-h-[700px] flex-col justify-between p-4">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Profile picture of John Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCGRevUmZve_vFaBnZ4UHvP38zgUWzwAuENP8ABN8zKHO7lrDXlYUEGdp7QnhqmPrxZ1SBaBK1AvgE3Qsa6mOaRrjeqH4Z9_CtStwKUcS32fgt2gS6B5QTpC6CynV3IAh9gCmRjhwQWppKcjLNzAbtNbhNdGfLrjJPY_Ggg9Z-LPh04SvyC5FyHw9VXETS5Oy8o8ZprcnmVnxtWO3tzZoS_hQLcsbVLboypkTK2vh3PQ4sXqN4_NuhIN4twBbkQ2b4nbJNk-6FGcOI");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-primary dark:text-white text-base font-medium leading-normal">John Doe</h1>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Property Manager</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">dashboard</span>
+<p class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">apartment</span>
+<p class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal">Properties</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">group</span>
+<p class="text-primary text-sm font-bold leading-normal">Tenant Directory</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">build</span>
+<p class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal">Maintenance</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">assessment</span>
+<p class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal">Reports</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90">
+<span class="truncate">Add New Property</span>
+</button>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">settings</span>
+<p class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal">Settings</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">help_outline</span>
+<p class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal">Help</p>
+</a>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex flex-1 flex-col p-6 lg:p-8">
+<div class="w-full max-w-7xl mx-auto">
+<!-- PageHeading -->
+<header class="flex flex-wrap justify-between items-center gap-4 mb-6">
+<h1 class="text-text-primary dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Tenant Directory</h1>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] gap-2 hover:bg-primary/90">
+<span class="material-symbols-outlined text-base">add</span>
+<span class="truncate">Add Tenant</span>
+</button>
+</header>
+<div class="flex flex-col lg:flex-row gap-6">
+<!-- Filters Column -->
+<aside class="w-full lg:w-1/4 xl:w-1/5">
+<div class="bg-white dark:bg-gray-800 p-4 rounded-xl border border-border-light dark:border-border-dark">
+<h3 class="text-text-primary dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Filters</h3>
+<div class="flex flex-col gap-4">
+<label class="flex flex-col">
+<p class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal pb-2">Filter by Property</p>
+<select class="form-select w-full rounded-lg border-border-light dark:border-border-dark bg-white dark:bg-gray-700 dark:text-gray-200 focus:ring-primary focus:border-primary text-sm">
+<option>All Properties</option>
+<option>Maple Crest Towers</option>
+<option>Oakridge Apartments</option>
+<option>Willow Creek Estates</option>
+</select>
+</label>
+<label class="flex flex-col">
+<p class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal pb-2">Filter by Lease Status</p>
+<select class="form-select w-full rounded-lg border-border-light dark:border-border-dark bg-white dark:bg-gray-700 dark:text-gray-200 focus:ring-primary focus:border-primary text-sm">
+<option>All Statuses</option>
+<option>Active</option>
+<option>Expiring Soon</option>
+<option>Month-to-Month</option>
+<option>Inactive</option>
+</select>
+</label>
+<div class="flex flex-col sm:flex-row lg:flex-col gap-2 pt-2">
+<button class="flex-1 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90">
+<span class="truncate">Apply Filters</span>
+</button>
+<button class="flex-1 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-gray-200 dark:bg-gray-600 text-text-primary dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-500">
+<span class="truncate">Reset</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Tenant List Column -->
+<div class="w-full lg:w-3/4 xl:w-4/5">
+<!-- SearchBar -->
+<div class="mb-4">
+<label class="flex flex-col min-w-40 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-12">
+<div class="text-text-secondary dark:text-gray-400 flex bg-white dark:bg-gray-800 border border-r-0 border-border-light dark:border-border-dark items-center justify-center pl-4 rounded-l-lg">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-text-primary dark:text-gray-200 focus:outline-0 focus:ring-primary focus:border-primary border-border-light dark:border-border-dark bg-white dark:bg-gray-800 h-full placeholder:text-text-secondary px-4 text-base font-normal leading-normal" placeholder="Search by name or unit..." value=""/>
+</div>
+</label>
+</div>
+<!-- Tenant Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+<!-- Tenant Card 1: Active -->
+<div class="bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark p-4 flex flex-col gap-4 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-shadow">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Profile picture of Olivia Chen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDftD61AoFd8PAeQsmF7knX3Mi_es6XoFrI-ure8DnnMWpoXt3K0cA1E8K7IJ90-fpzwl0DTeV6mmNX9ncCgAgySyRNlF8ysOacQL3i9-G5WeegH128xRZAr2ySzLwSXNNhP4KkKvRxLhE3rAfE3gC_N0PImSOBteRfqkbZ9NAcsV7rDQXCFfZBo9JnGe33k-Fj5nYV4CxKeLUqoOxgj04L2jW2sqC91ybGBSNXJ080LEqpvB9N_0fOb8dfGoIGdFvgW6f4TPE7rOo");'></div>
+<div class="flex flex-col">
+<h3 class="text-text-primary dark:text-white text-base font-bold leading-normal">Olivia Chen</h3>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Maple Crest - Unit 402</p>
+</div>
+</div>
+<div>
+<span class="inline-flex items-center rounded-full bg-success/10 px-3 py-1 text-xs font-medium text-success dark:bg-success/20 dark:text-green-300">Active</span>
+</div>
+<div class="flex items-center justify-start gap-4 pt-2 border-t border-border-light dark:border-border-dark">
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">call</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">sms</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">chat</span></button>
+</div>
+</div>
+<!-- Tenant Card 2: Expiring Soon -->
+<div class="bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark p-4 flex flex-col gap-4 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-shadow">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Profile picture of Benjamin Carter" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYz0B1FYNjTvwbkoRE86G-4FxLoJ-b8viVUJtvLYbdkzyxBtmb1cOnsjgRBA63QTt2M501j_bXhPskbPkkMLKJmXWHJUsU-JkKe9QXj3VSRaVKOMbMcqGqN8sSHP8ECRxv5HUGVJFd1KeQH9kLgU-L8vZ8Uiam9bctyU8h6DuiRqfF4bvatO1qHf9UyXyfk6awCBCC9IEmL3IQ4mugp9ppKqug5sJ3Vs51XOIlfsMBVR6hVrVuVFEjUYHMwfQH0ON65Adch2_zt-c");'></div>
+<div class="flex flex-col">
+<h3 class="text-text-primary dark:text-white text-base font-bold leading-normal">Benjamin Carter</h3>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Oakridge Apts - Unit 11B</p>
+</div>
+</div>
+<div>
+<span class="inline-flex items-center rounded-full bg-warning/10 px-3 py-1 text-xs font-medium text-warning dark:bg-warning/20 dark:text-yellow-300">Expiring Soon</span>
+</div>
+<div class="flex items-center justify-start gap-4 pt-2 border-t border-border-light dark:border-border-dark">
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">call</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">sms</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">chat</span></button>
+</div>
+</div>
+<!-- Tenant Card 3: Month-to-Month -->
+<div class="bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark p-4 flex flex-col gap-4 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-shadow">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Profile picture of Aisha Khan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEi4Q1YVvWN66o_aCYfChd4tWN8QhooEHQsM8vN4iv7G_CaCrYaDKSrmA1mC9Tve0bKnvaDPqHEDyktEqWaPNu_SFhc_DJbJOjigOYIHNS19bH9OYlpfIZf93eK5eY-u7s-DxBCSX69o9nbfqgOq05bKkeUymCmnq5Hgf9hzlu-NB0fNOSLkhFZ2Cut7HA1RZLRo7qnQVvrLPOG1OiFKBgkBrPW7FO4SNR5ZhzS4Au2B3U6Zl0ZbzrnyDDEqzfWIJJHyoXL_f-bd8");'></div>
+<div class="flex flex-col">
+<h3 class="text-text-primary dark:text-white text-base font-bold leading-normal">Aisha Khan</h3>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Willow Creek - Unit 205</p>
+</div>
+</div>
+<div>
+<span class="inline-flex items-center rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent dark:bg-accent/20 dark:text-orange-300">Month-to-Month</span>
+</div>
+<div class="flex items-center justify-start gap-4 pt-2 border-t border-border-light dark:border-border-dark">
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">call</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">sms</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">chat</span></button>
+</div>
+</div>
+<!-- More Tenant Cards... -->
+<div class="bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark p-4 flex flex-col gap-4 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-shadow">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Profile picture of Liam O'Connell" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCzWznppTuPvyMW5G3BuOrquwvuvdLMv4-Yatp3rDJS70DHGbbu42T6e--4GSuqb7dcUsyShq4JMoDl9EilA5cqqANvyW0YD6_sjsYFtWU6-YJesA6eLwKC48pdQkbl74uiKUyTwWpn1UGwrqJJdNlBiFQ8QZ-wfkQtZylakSFmy4PXHhfGJ_d8kww7-O6jISI06Mu4yt8I6OOF8xYhqqe-vfKsQSKNqNOa8rtfXLogOhnFfxMN7xcJ00mazeOGLaVFjN5HAuDwyPc");'></div>
+<div class="flex flex-col">
+<h3 class="text-text-primary dark:text-white text-base font-bold leading-normal">Liam O'Connell</h3>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Maple Crest - Unit 810</p>
+</div>
+</div>
+<div>
+<span class="inline-flex items-center rounded-full bg-success/10 px-3 py-1 text-xs font-medium text-success dark:bg-success/20 dark:text-green-300">Active</span>
+</div>
+<div class="flex items-center justify-start gap-4 pt-2 border-t border-border-light dark:border-border-dark">
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">call</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">sms</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">chat</span></button>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark p-4 flex flex-col gap-4 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-shadow">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Profile picture of Sofia Rossi" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1k3rGOzpGz4NhMUM1KdarxdeEQcgi8S0tdAsUQ2XHf-BAW3wOoHERuh1AQBny8s41vxN14m2zc4f-5Hc92HeOBBPCPzXxW5HSrWFKaqTd_aXZ4I8X8ElQTe3pMWhDDaQsUUjxgkNPMFQ63ymdU717EauIHDMp6mwKMP7W76usK6VsmecLpwxhURLyn_4QjzDkfLJMx94hwH2kKxiCodaHOvEHkmvkbGSa7Ml5nsYv-oBMz2R3yWz46BQno0lCVtHfzWavUSHm8Mo");'></div>
+<div class="flex flex-col">
+<h3 class="text-text-primary dark:text-white text-base font-bold leading-normal">Sofia Rossi</h3>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Oakridge Apts - Unit 3A</p>
+</div>
+</div>
+<div>
+<span class="inline-flex items-center rounded-full bg-success/10 px-3 py-1 text-xs font-medium text-success dark:bg-success/20 dark:text-green-300">Active</span>
+</div>
+<div class="flex items-center justify-start gap-4 pt-2 border-t border-border-light dark:border-border-dark">
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">call</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">sms</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">chat</span></button>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark p-4 flex flex-col gap-4 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-shadow">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Profile picture of Noah Kim" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAuHQG4c6y_TCwdJa2JH_5_G7hzxyifneCujuXy9diBSWVTuO7wmKUGzk4TeRJ0LE_eSN8wbizBNmrX2iBLNEg2NBeGp6Swf2aJ5of-ytovgCBRxB_gVhEKJ8YYelWePrbhSoyK6ANt3hnAyeE-XQ2rruAnb7GOR0SWcexzdXYa9zMvVg3XwZ8HnnZkhHv2BW3WIDAHoTgTcV3UfW8G3-HHxRFXvwaHkGOq_nsLgzyr3QGLzvWcvXn-jDyfrtMwRQoscHmMTF--2lw");'></div>
+<div class="flex flex-col">
+<h3 class="text-text-primary dark:text-white text-base font-bold leading-normal">Noah Kim</h3>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Maple Crest - Unit 501</p>
+</div>
+</div>
+<div>
+<span class="inline-flex items-center rounded-full bg-gray-200 dark:bg-gray-600 px-3 py-1 text-xs font-medium text-text-secondary dark:text-gray-300">Inactive</span>
+</div>
+<div class="flex items-center justify-start gap-4 pt-2 border-t border-border-light dark:border-border-dark">
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">call</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">sms</span></button>
+<button class="text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-primary"><span class="material-symbols-outlined">chat</span></button>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex items-center justify-between mt-6 px-2">
+<p class="text-sm text-text-secondary dark:text-gray-400">
+                                Showing <span class="font-medium text-text-primary dark:text-white">1</span> to <span class="font-medium text-text-primary dark:text-white">6</span> of <span class="font-medium text-text-primary dark:text-white">24</span> results
+                            </p>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">chevron_left</span>
+</button>
+<button class="flex items-center justify-center size-8 rounded-lg text-sm font-bold bg-primary text-white">1</button>
+<button class="flex items-center justify-center size-8 rounded-lg text-sm font-medium hover:bg-gray-100 dark:hover:bg-gray-700">2</button>
+<button class="flex items-center justify-center size-8 rounded-lg text-sm font-medium hover:bg-gray-100 dark:hover:bg-gray-700">3</button>
+<button class="flex items-center justify-center p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Next Button -->
+<a
+  href="inappmessage.html"
+  class="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-white text-sm font-bold shadow-lg hover:bg-primary/90 transition"
+>
+  <span>Next</span>
+  <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</body></html>

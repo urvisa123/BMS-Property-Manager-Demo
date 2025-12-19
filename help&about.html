@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Help &amp; About - Building Management System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2563EB",
+            "background-light": "#F9FAFB",
+            "background-dark": "#1F2937",
+            "text-primary-light": "#111827",
+            "text-primary-dark": "#F9FAFB",
+            "text-secondary-light": "#6B7280",
+            "text-secondary-dark": "#9CA3AF",
+            "border-light": "#E5E7EB",
+            "border-dark": "#374151",
+            "card-light": "#FFFFFF",
+            "card-dark": "#111827",
+            "destructive": "#EF4444",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem", 
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="flex h-full w-full flex-1">
+<!-- SideNavBar -->
+<aside class="flex w-64 flex-col border-r border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4">
+<div class="flex h-full min-h-[700px] flex-col justify-between">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 px-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAOIJfHe2LELjC6XFrT0TccfArbDAWU0ARUTUEi_CqB9CXsTrIn2uz2NvysyX-d5a6goINCxzafJmjnguJO94yI-hL5hxvFm8e5OG4v7cvoI8lSiCnTJUollAq85a8v8NwpTlDGqezQDVdhYd05NKTY82qFEcTbw1YCtjryeM5NEjzIkLUvUa_8PvRhTr5L9ZxqhTtkZO9_glP0H5YRM5R3MzOIUb_9vlXoNabzmvaKJHPUjeyCBTSIPD1GOfLipYXRXkyqkpNfKeE");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal">John Doe</h1>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Property Manager</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">dashboard</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">apartment</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Properties</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">groups</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Tenants</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">construction</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Maintenance</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-primary">help</span>
+<p class="text-primary text-sm font-medium leading-normal">Help &amp; About</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">settings</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Settings</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto p-8">
+<div class="mx-auto max-w-4xl">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between gap-3 pb-6">
+<h1 class="text-text-primary-light dark:text-text-primary-dark text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Help &amp; About</h1>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2 flex flex-col gap-8">
+<!-- Help & Support Card -->
+<div class="bg-card-light dark:bg-card-dark rounded-xl border border-border-light dark:border-border-dark shadow-sm">
+<!-- Section Header -->
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-6 pt-6 pb-2">Help &amp; Support</h2>
+<!-- Accordions for FAQs -->
+<div class="flex flex-col p-4">
+<details class="flex flex-col border-t border-border-light dark:border-border-dark py-2 group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-3 px-2">
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">How do I reset my password?</p>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal pb-2 px-2">To reset your password, go to the login screen and click the 'Forgot Password' link. You will receive an email with instructions on how to set a new password for your account.</p>
+</details>
+<details class="flex flex-col border-t border-border-light dark:border-border-dark py-2 group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-3 px-2">
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">Where can I find my lease documents?</p>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal pb-2 px-2">Lease documents are available under the 'Documents' tab within your specific property details page. You can view, download, and print them from there.</p>
+</details>
+<details class="flex flex-col border-t border-t-border-light dark:border-border-dark py-2 group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-3 px-2">
+<p class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal">How do I submit a maintenance request?</p>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal pb-2 px-2">Navigate to the 'Maintenance' section from the main menu, click 'New Request', fill out the form with details and photos, and submit. You will be notified of any updates.</p>
+</details>
+</div>
+<!-- Contact Support List Item -->
+<div class="border-t border-border-light dark:border-border-dark px-6 py-5">
+<div class="flex flex-wrap items-center gap-4 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-text-primary-light dark:text-text-primary-dark flex items-center justify-center rounded-lg bg-background-light dark:bg-background-dark shrink-0 size-10">
+<span class="material-symbols-outlined">contact_support</span>
+</div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1">Need more help? Contact our support team.</p>
+</div>
+<div class="shrink-0">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-medium leading-normal shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span>Contact Support</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- About & Version Card -->
+<div class="lg:col-span-1">
+<div class="bg-card-light dark:bg-card-dark rounded-xl border border-border-light dark:border-border-dark shadow-sm p-6 flex flex-col gap-6">
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-[22px] font-bold leading-tight tracking-[-0.015em]">About This Application</h2>
+<div class="flex flex-col gap-4">
+<div>
+<p class="text-sm font-medium text-text-primary-light dark:text-text-primary-dark">Version</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">2.1.0 (Canada)</p>
+</div>
+<div>
+<p class="text-sm font-medium text-text-primary-light dark:text-text-primary-dark">Legal</p>
+<div class="flex flex-col items-start mt-1">
+<a class="text-sm text-primary hover:underline" href="#">Terms of Service</a>
+<a class="text-sm text-primary hover:underline" href="#">Privacy Policy</a>
+</div>
+</div>
+<div>
+<p class="text-sm font-medium text-text-primary-light dark:text-text-primary-dark">Copyright</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">© 2024 PropManage Inc. All rights reserved.</p>
+</div>
+</div>
+<div class="border-t border-border-light dark:border-border-dark pt-6">
+<button class="flex w-full min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-10 px-4 bg-red-50 dark:bg-destructive/10 text-destructive text-sm font-medium leading-normal hover:bg-red-100 dark:hover:bg-destructive/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-destructive">
+<span class="material-symbols-outlined !text-xl">logout</span>
+<span>Logout</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

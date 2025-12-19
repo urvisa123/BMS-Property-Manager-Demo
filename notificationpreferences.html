@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notification Preferences</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2563EB",
+                        "secondary": "#10B981",
+                        "accent": "#F59E0B",
+                        "success": "#22C52E",
+                        "warning": "#F59E0B",
+                        "error": "#EF4444",
+                        "background-light": "#F9FAFB",
+                        "background-dark": "#1F2937",
+                        "text-primary-light": "#111827",
+                        "text-primary-dark": "#F9FAFB",
+                        "text-secondary-light": "#6B7280",
+                        "text-secondary-dark": "#9CA3AF",
+                        "border-light": "#E5E7EB",
+                        "border-dark": "#374151"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-primary-light dark:text-text-primary-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-6 sm:px-10 py-3 bg-white dark:bg-gray-800 sticky top-0 z-10">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">domain</span>
+<h2 class="text-lg font-bold tracking-[-0.015em]">BMS</h2>
+</div>
+<div class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Dashboard</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Properties</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Tenants</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Maintenance</a>
+<a class="text-sm font-medium text-primary dark:text-primary font-bold" href="#">Settings</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-background-light dark:bg-background-dark text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-background-light dark:bg-background-dark text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined text-xl">help</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3az5cEi4wV_-fWlgQNYCuDHKh_KyS4I8NoBTCICLLVmgzmIoS5CrYTARsvqAa10dkb8No4sAN-jm1Csz6v4qaIyeVZ646zOSCQIeC7xXXXtEqMjOgHpVBsipOx2TMqw2HK3EHf4WD8nMBp60yaJHqsZQicDDx7l2ByVs9GlOjUZCSElC2ZwnJ9fBKAy_kYiMDwrrScBD_7jgysyMY94fVJDFeryEEgngnI_2xwZ001ZQR9bIV2Qg2CFNGurmURYgssx0P5h-hGPQ");'></div>
+</div>
+</header>
+<div class="flex flex-1">
+<!-- SideNavBar -->
+<aside class="hidden md:flex w-64 flex-col justify-between border-r border-border-light dark:border-border-dark bg-white dark:bg-gray-800 p-4">
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">dashboard</span>
+<p class="text-sm font-medium">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">account_circle</span>
+<p class="text-sm font-medium">Profile</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">description</span>
+<p class="text-sm font-medium">My Lease</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">payment</span>
+<p class="text-sm font-medium">Payments</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">build</span>
+<p class="text-sm font-medium">Maintenance</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-primary">settings</span>
+<p class="text-sm font-medium text-primary">Settings</p>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark" href="#">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">logout</span>
+<p class="text-sm font-medium">Logout</p>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-6 sm:p-8 lg:p-10">
+<div class="max-w-4xl mx-auto">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3 mb-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-4xl font-black tracking-[-0.033em]">Notification Preferences</h1>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">Manage how you receive communications from property management.</p>
+</div>
+</div>
+<div class="space-y-10">
+<!-- Notification Channels Section -->
+<section>
+<h2 class="text-[22px] font-bold tracking-[-0.015em] pb-4 border-b border-border-light dark:border-border-dark">Notification Channels</h2>
+<div class="mt-6 space-y-6">
+<!-- ListItem -->
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-white dark:bg-gray-800 shrink-0 size-12 border border-border-light dark:border-border-dark">
+<span class="material-symbols-outlined">phone_iphone</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium">Push Notifications</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">For mobile app alerts</p>
+</div>
+</div>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+</div>
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-white dark:bg-gray-800 shrink-0 size-12 border border-border-light dark:border-border-dark">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium">Email Notifications</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">For updates to your inbox</p>
+</div>
+</div>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+</div>
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-white dark:bg-gray-800 shrink-0 size-12 border border-border-light dark:border-border-dark">
+<span class="material-symbols-outlined">sms</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium">SMS Notifications</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">For text message alerts</p>
+</div>
+</div>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-0"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Granular Notification Categories Section -->
+<section>
+<h2 class="text-[22px] font-bold tracking-[-0.015em] pb-4 border-b border-border-light dark:border-border-dark">Notification Categories</h2>
+<div class="mt-6 divide-y divide-border-light dark:divide-border-dark">
+<!-- Granular Item -->
+<div class="grid grid-cols-1 md:grid-cols-2 items-center gap-4 py-5">
+<div>
+<p class="font-medium">Rent Reminders</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Upcoming payments, overdue notices.</p>
+</div>
+<div class="grid grid-cols-3 gap-4 items-center justify-items-end">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input class="invisible absolute" disabled="" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-0 opacity-50"></div>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 items-center gap-4 py-5">
+<div>
+<p class="font-medium">Maintenance Updates</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Request status, scheduled visits.</p>
+</div>
+<div class="grid grid-cols-3 gap-4 items-center justify-items-end">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input class="invisible absolute" disabled="" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-0 opacity-50"></div>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 items-center gap-4 py-5">
+<div>
+<p class="font-medium">Community Announcements</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Building notices, policy changes.</p>
+</div>
+<div class="grid grid-cols-3 gap-4 items-center justify-items-end">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input class="invisible absolute" disabled="" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-0 opacity-50"></div>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 items-center gap-4 py-5">
+<div>
+<p class="font-medium">Community Events</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Social gatherings, meetings.</p>
+</div>
+<div class="grid grid-cols-3 gap-4 items-center justify-items-end">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input checked="" class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-[20px]"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input class="invisible absolute" disabled="" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-0 opacity-50"></div>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 items-center gap-4 py-5">
+<div>
+<p class="font-medium">Marketing &amp; Promotions</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Local offers, renewal incentives.</p>
+</div>
+<div class="grid grid-cols-3 gap-4 items-center justify-items-end">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-0"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input class="invisible absolute" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-0"></div>
+</label>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:bg-primary">
+<input class="invisible absolute" disabled="" type="checkbox"/>
+<div class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out transform translate-x-0 opacity-50"></div>
+</label>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Action Bar -->
+<div class="mt-10 pt-6 border-t border-border-light dark:border-border-dark flex justify-end">
+<button class="flex items-center justify-center rounded-lg h-12 bg-primary text-white gap-2 text-base font-bold leading-normal px-6 hover:bg-primary/90 disabled:bg-gray-300 dark:disabled:bg-gray-600 disabled:cursor-not-allowed">
+                            Save Changes
+                        </button>
+</div>
+</div>
+</main>
+</div>
+</div>
+<a
+  href="help&about.html"
+  class="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-white text-sm font-bold shadow-lg hover:bg-primary/90 transition"
+>
+  <span>Next</span>
+  <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</body></html>

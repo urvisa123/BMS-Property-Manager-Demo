@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PropertEase - Property Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2563eb",
+              "secondary": "#10b981",
+              "accent": "#f59e0b",
+              "success": "#22c52e",
+              "warning": "#f59e0b",
+              "error": "#ef4444",
+              "background-light": "#f9fafb",
+              "background-dark": "#1f2937",
+              "text-primary": "#111827",
+              "text-secondary": "#6b7280",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-primary dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm px-4 md:px-8 lg:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-text-primary dark:text-white">
+<div class="w-6 h-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">PropertEase</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-white" href="#">Dashboard</a>
+<a class="text-sm font-bold text-primary dark:text-white" href="#">Properties</a>
+<a class="text-sm font-medium text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-white" href="#">Tenants</a>
+<a class="text-sm font-medium text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-white" href="#">Maintenance</a>
+<a class="text-sm font-medium text-text-secondary dark:text-gray-400 hover:text-primary dark:hover:text-white" href="#">Reports</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<label class="hidden lg:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-text-secondary dark:text-gray-400 flex bg-gray-100 dark:bg-gray-700/50 items-center justify-center pl-3 rounded-l-lg">
+<span class="material-symbols-outlined !text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-text-primary dark:text-gray-200 focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-gray-100 dark:bg-gray-700/50 h-full placeholder:text-text-secondary dark:placeholder:text-gray-500 px-2 text-sm font-normal leading-normal" placeholder="Search" value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-100 dark:bg-gray-700/50 text-text-primary dark:text-gray-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-100 dark:bg-gray-700/50 text-text-primary dark:text-gray-200">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALyc71UWgRy-KoJQSDxxmDmfJQ64jgR4cc31s1NYh17W18Earq5fNjmU3gnAy1nqVOwRD1uCkYdLdNrUloR_zWtG9PnN6sYYG42AdWU0gIoirCYNXKyhJKIWGMaWNrpo_yGnl4SatP_4S95vXGZD7TYu5LmR6Vfg5mhsrFUtdz3g-U8r7uLHI49fDgwOc-ofqMPO46uHidIt3RGATG9__Ytk0BcPGrn0lptSTaFwUVyDREkHimd1IGmp8Sg0aEK2_fAsAxA2fXc30");'></div>
+</div>
+</header>
+<main class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-8 px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col w-full max-w-6xl flex-1 gap-6">
+<div class="flex flex-wrap gap-2 items-center">
+<a class="text-text-secondary dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary" href="#">Properties</a>
+<span class="text-text-secondary dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-text-primary dark:text-gray-200 text-sm font-medium leading-normal">Maple Leaf Tower</span>
+</div>
+<div class="@container">
+<div class="bg-cover bg-center flex flex-col justify-end overflow-hidden @[480px]:rounded-xl min-h-80 md:min-h-[400px]" data-alt="Exterior view of the Maple Leaf Tower building" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPi3GlC31QS-EY6QC80mSVl7--57VPdt2LqCvEblivrG5-SYIPdsHOBpJM0cnrNn8gCqV02ksoj-tEw-9_3nyfYMR9iuLz-oxMY7PgMSbHgiJvY-VWpU4kjlbuazCGxofpFJ7juu9JVkpfYEwopCYRCDH8Z8CZuyMb-0OaCfbApbvaX9VPwwOW7Ty58nG6C2QZiumKzSdtXQGYWhihiHhYbw8MQTkV8_bKofmtSItLE7nsbkyw2BnaOoVtRUwAqf2ABjIYCj24E5A");'>
+<div class="flex justify-center gap-2 p-5">
+<div class="size-2 rounded-full bg-white"></div>
+<div class="size-2 rounded-full bg-white/50"></div>
+<div class="size-2 rounded-full bg-white/50"></div>
+<div class="size-2 rounded-full bg-white/50"></div>
+<div class="size-2 rounded-full bg-white/50"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-start justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h1 class="text-text-primary dark:text-white text-3xl md:text-4xl font-black leading-tight tracking-[-0.03em]">Maple Leaf Tower</h1>
+<p class="text-text-secondary dark:text-gray-400 text-base font-normal leading-normal">123 Maple Street, Toronto, ON, Canada M5H 2N2</p>
+</div>
+<a
+  href="unitoverview.html"
+  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 gap-2 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors"
+>
+  <span class="material-symbols-outlined !text-xl">add</span>
+  <span class="truncate">Add Unit</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="flex flex-col gap-2 rounded-xl p-6 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-medium leading-normal">Property Type</p>
+<p class="text-text-primary dark:text-white tracking-light text-2xl font-bold leading-tight">Apartment</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-6 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-medium leading-normal">Property Value</p>
+<p class="text-text-primary dark:text-white tracking-light text-2xl font-bold leading-tight">$25,000,000</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-6 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-medium leading-normal">Purchase Date</p>
+<p class="text-text-primary dark:text-white tracking-light text-2xl font-bold leading-tight">Jan 15, 2020</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl p-6 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark">
+<div class="flex justify-between items-center">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-medium leading-normal">Total Units</p>
+<p class="text-text-primary dark:text-white text-2xl font-bold leading-tight">150</p>
+</div>
+<div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+<div class="bg-secondary h-2 rounded-full" style="width: 85%"></div>
+</div>
+<div class="flex justify-between mt-2 text-xs">
+<span class="text-secondary font-semibold">128 Occupied</span>
+<span class="text-text-secondary dark:text-gray-400">22 Vacant</span>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 flex flex-col gap-4 rounded-xl p-6 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark">
+<h3 class="text-text-primary dark:text-white font-bold text-lg">Unit Overview</h3>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="border-b border-gray-200 dark:border-gray-700">
+<tr class="text-xs text-text-secondary dark:text-gray-400 uppercase">
+<th class="py-3 px-4 font-medium">Unit</th>
+<th class="py-3 px-4 font-medium">Tenant</th>
+<th class="py-3 px-4 font-medium">Rent</th>
+<th class="py-3 px-4 font-medium">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-gray-100 dark:border-gray-800 text-sm text-text-primary dark:text-gray-300">
+<td class="py-4 px-4 font-medium">#101</td>
+<td class="py-4 px-4">John Doe</td>
+<td class="py-4 px-4">$2,500/mo</td>
+<td class="py-4 px-4"><span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-secondary/10 text-secondary">Occupied</span></td>
+</tr>
+<tr class="border-b border-gray-100 dark:border-gray-800 text-sm text-text-primary dark:text-gray-300">
+<td class="py-4 px-4 font-medium">#102</td>
+<td class="py-4 px-4">-</td>
+<td class="py-4 px-4">$2,650/mo</td>
+<td class="py-4 px-4"><span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-accent/10 text-accent">Vacant</span></td>
+</tr>
+<tr class="text-sm text-text-primary dark:text-gray-300">
+<td class="py-4 px-4 font-medium">#103</td>
+<td class="py-4 px-4">Jane Smith</td>
+<td class="py-4 px-4">$2,550/mo</td>
+<td class="py-4 px-4"><span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-secondary/10 text-secondary">Occupied</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl p-6 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark">
+<h3 class="text-text-primary dark:text-white font-bold text-lg">Management</h3>
+<div class="flex flex-col gap-4">
+<div>
+<p class="text-text-secondary dark:text-gray-400 text-sm">Assigned Manager</p>
+<div class="flex items-center gap-3 mt-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Profile picture of Sarah Chen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC67gSWtEfPLFp5wVuIm9d6YjQEOno0HSHXgmnqelzbCDoY3LBEX9ugyOZYl8k7LuefYnnOBGfO4a3B9czEpQN1Q8Uio7GAWux16Y8iwiM7b6XyX_tm2tWWXs5uOkXcGDj0E5HJSD27bMgozrvpfxJYpry3WLJt2871ZTLYWFMLwQkyUh23Et_GdTy5Edn3L5yoVWh4XGu0RSeRz1kXdQHwmQ5GRcx6a9ieGGk1QjnRqc10Dx25P_EpCHgcNh7IyqfzHSG3MduzK28");'></div>
+<div>
+<p class="font-semibold text-text-primary dark:text-white">Sarah Chen</p>
+<a class="text-sm text-primary hover:underline" href="mailto:sarah.chen@example.com">sarah.chen@example.com</a>
+</div>
+</div>
+</div>
+<div>
+<p class="text-text-secondary dark:text-gray-400 text-sm mb-2">Actions</p>
+<button class="w-full flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold rounded-lg border border-gray-300 dark:border-gray-600 text-text-primary dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-700/50 transition-colors">
+<span class="material-symbols-outlined !text-xl">folder_open</span>
+<span>View Documents</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="w-full border-t border-gray-200 dark:border-gray-700 mt-auto">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex justify-between items-center text-sm text-text-secondary dark:text-gray-400">
+<p>© 2024 PropertEase. All Rights Reserved.</p>
+<div class="flex gap-4">
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

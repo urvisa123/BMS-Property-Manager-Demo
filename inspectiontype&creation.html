@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inspections - Building Management System</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2563EB",
+              "secondary": "#10B981",
+              "accent": "#F59E0B",
+              "success": "#22C52E",
+              "warning": "#F59E0B",
+              "error": "#EF4444",
+              "background-light": "#F9FAFB",
+              "background-dark": "#1F2937",
+              "text-primary": "#111827",
+              "text-secondary": "#6B7280",
+              "border-light": "#E5E7EB",
+              "border-dark": "#374151"
+            },
+            fontFamily: {
+              "display": ["Public Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-primary dark:text-gray-200">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<div class="flex flex-col w-64 bg-white dark:bg-background-dark border-r border-border-light dark:border-border-dark">
+<div class="flex flex-col flex-1 justify-between p-4">
+<div class="flex flex-col gap-4">
+<div class="flex gap-3 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCiluOgmkdataqoVQJ5FSqOYjPvOHdRym3XbDIocKQpb4jB1hH1EmBmDHWAdYlPc0rsDgceTmXQ43iB2RHzn_zFz7T_540huwsDKKxvVeul_lwN-Rpd6MmTvUhtXoqy50C2lN0jXJd45iRD5jCdEUcKHz63PJRnFckG4yL5-zwHUMKDNKwYJL1ZRoBkpq8hb4HIxDtf8b4CkB1YsAG2Sud9vpuDHEqh_S4zRwYKH1ArKm1YJWCDnAyd9r4DUDGDiu9TuDCoOZYVGsU");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-primary dark:text-white text-base font-medium leading-normal">John Doe</h1>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Property Manager</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 mt-6">
+<a
+  href="propertymanagerdashboard.html"
+  class="flex items-center gap-3 px-3 py-2 rounded-lg
+         text-text-secondary dark:text-gray-300
+         hover:bg-gray-100 dark:hover:bg-gray-700"
+>
+  <span class="material-symbols-outlined text-xl">dashboard</span>
+  <p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-secondary dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-xl">apartment</span>
+<p class="text-sm font-medium leading-normal">Properties</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-secondary dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-xl">group</span>
+<p class="text-sm font-medium leading-normal">Tenants</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined text-xl !font-bold" style="font-variation-settings: 'FILL' 1;">fact_check</span>
+<p class="text-sm font-bold leading-normal">Inspections</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-secondary dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-xl">bar_chart</span>
+<p class="text-sm font-medium leading-normal">Reports</p>
+</a>
+</div>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-700 text-text-primary dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-600">
+<span class="material-symbols-outlined text-xl mr-2">logout</span>
+<span class="truncate">Log Out</span>
+</button>
+</div>
+</div>
+<!-- Main Content -->
+<main class="flex-1 p-8 overflow-y-auto">
+<div class="max-w-7xl mx-auto">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3 items-center">
+<p class="text-text-primary dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Inspections</p>
+</div>
+<!-- Tabs -->
+<div class="mt-6">
+<div class="flex border-b border-border-light dark:border-border-dark gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4" href="#">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-bold leading-normal tracking-[0.015em] hover:text-text-primary dark:hover:text-white">All</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary pb-[13px] pt-4" href="#">
+<p class="text-primary text-sm font-bold leading-normal tracking-[0.015em]">Move-In</p>
+<a
+  href="moveoutinspectionform.html"
+  class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4 hover:border-b-primary"
+>
+  <p class="text-text-secondary dark:text-gray-400 text-sm font-bold leading-normal tracking-[0.015em] hover:text-text-primary dark:hover:text-white">
+    Move-Out
+  </p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4" href="#">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-bold leading-normal tracking-[0.015em] hover:text-text-primary dark:hover:text-white">Routine</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4" href="#">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-bold leading-normal tracking-[0.015em] hover:text-text-primary dark:hover:text-white">Emergency</p>
+</a>
+</div>
+</div>
+<!-- Create New Inspection Card -->
+<div class="mt-8 p-6 bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark shadow-sm">
+<h2 class="text-text-primary dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-5">Create New Inspection</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-end">
+<label class="flex flex-col flex-1">
+<p class="text-text-primary dark:text-gray-300 text-sm font-medium leading-normal pb-2">Select Property</p>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-gray-700 h-12 placeholder:text-text-secondary px-3 text-base font-normal leading-normal">
+<option>The Grandview Apartments</option>
+<option>Oakwood Residences</option>
+</select>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-text-primary dark:text-gray-300 text-sm font-medium leading-normal pb-2">Select Unit</p>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-gray-700 h-12 placeholder:text-text-secondary px-3 text-base font-normal leading-normal">
+<option>Unit 101</option>
+<option>Unit 204</option>
+</select>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-text-primary dark:text-gray-300 text-sm font-medium leading-normal pb-2">Date &amp; Time</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-gray-700 h-12 placeholder:text-text-secondary px-3 text-base font-normal leading-normal" type="datetime-local" value="2024-08-15T10:30"/>
+</label>
+<a
+  href="roominspectionform.html"
+  class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90"
+>
+  <span class="truncate">Start New Inspection</span>
+</a>
+</div>
+</div>
+<!-- Inspection Form -->
+<div class="mt-8 p-6 bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark shadow-sm">
+<div class="flex justify-between items-center pb-5 border-b border-border-light dark:border-border-dark">
+<h2 class="text-text-primary dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Living Room Inspection</h2>
+<div class="flex items-center gap-4">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-medium">Select Room:</p>
+<select class="form-select w-48 rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-gray-700 h-10 px-3 text-sm font-normal">
+<option>Living Room</option>
+<option>Kitchen</option>
+<option>Bedroom 1</option>
+<option>Bathroom</option>
+</select>
+</div>
+</div>
+<!-- Checklist -->
+<div class="mt-6 space-y-4">
+<!-- Checklist Item -->
+<div class="grid grid-cols-12 gap-4 items-center p-3 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700/50">
+<div class="col-span-3"><p class="font-medium text-text-primary dark:text-gray-200">Walls</p></div>
+<div class="col-span-3">
+<select class="form-select w-full rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-gray-700 h-10 px-3 text-sm">
+<option>Excellent</option><option>Good</option><option>Fair</option><option>Poor</option><option>Damaged</option>
+</select>
+</div>
+<div class="col-span-6 flex items-center justify-end gap-2">
+<button class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 text-text-secondary dark:text-gray-300"><span class="material-symbols-outlined text-xl">add_a_photo</span></button>
+<button class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 text-text-secondary dark:text-gray-300"><span class="material-symbols-outlined text-xl">mic</span></button>
+<div class="flex items-center gap-1 text-accent">
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl text-gray-300 dark:text-gray-600 cursor-pointer">star_outline</span>
+</div>
+<label class="flex items-center gap-2 cursor-pointer text-sm text-warning font-medium">
+<input class="form-checkbox rounded text-warning focus:ring-warning/50" type="checkbox"/>
+                                    Flag Issue
+                                </label>
+</div>
+</div>
+<!-- Checklist Item (Flagged) -->
+<div class="grid grid-cols-12 gap-4 items-center p-3 rounded-lg bg-warning/10 dark:bg-warning/20 border-l-4 border-warning">
+<div class="col-span-3"><p class="font-medium text-text-primary dark:text-gray-200">Floors</p></div>
+<div class="col-span-3">
+<select class="form-select w-full rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-gray-700 h-10 px-3 text-sm">
+<option>Excellent</option><option>Good</option><option>Fair</option><option selected="">Poor</option><option>Damaged</option>
+</select>
+</div>
+<div class="col-span-6 flex items-center justify-end gap-2">
+<button class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 text-text-secondary dark:text-gray-300"><span class="material-symbols-outlined text-xl">add_a_photo</span></button>
+<button class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 text-text-secondary dark:text-gray-300"><span class="material-symbols-outlined text-xl">mic</span></button>
+<div class="flex items-center gap-1 text-accent">
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl text-gray-300 dark:text-gray-600 cursor-pointer">star_outline</span>
+<span class="material-symbols-outlined text-2xl text-gray-300 dark:text-gray-600 cursor-pointer">star_outline</span>
+<span class="material-symbols-outlined text-2xl text-gray-300 dark:text-gray-600 cursor-pointer">star_outline</span>
+</div>
+<label class="flex items-center gap-2 cursor-pointer text-sm text-warning font-medium">
+<input checked="" class="form-checkbox rounded text-warning focus:ring-warning/50" type="checkbox"/>
+                                    Flag Issue
+                                </label>
+</div>
+<div class="col-span-12 pl-3 flex items-center gap-4">
+<p class="text-sm font-medium text-text-secondary dark:text-gray-400">Priority:</p>
+<select class="form-select w-40 rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-warning/50 border-warning/50 bg-warning/5 dark:bg-gray-700 h-9 px-3 text-sm">
+<option>Low</option><option selected="">Medium</option><option>High</option>
+</select>
+<input class="form-input flex-1 rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-warning/50 border-warning/50 bg-warning/5 dark:bg-gray-700 h-9 px-3 text-sm" placeholder="Note: Scratches near the entrance..." type="text"/>
+</div>
+</div>
+<!-- Checklist Item -->
+<div class="grid grid-cols-12 gap-4 items-center p-3 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700/50">
+<div class="col-span-3"><p class="font-medium text-text-primary dark:text-gray-200">Ceiling</p></div>
+<div class="col-span-3">
+<select class="form-select w-full rounded-lg text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-gray-700 h-10 px-3 text-sm">
+<option selected="">Excellent</option><option>Good</option><option>Fair</option><option>Poor</option><option>Damaged</option>
+</select>
+</div>
+<div class="col-span-6 flex items-center justify-end gap-2">
+<button class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 text-text-secondary dark:text-gray-300"><span class="material-symbols-outlined text-xl">add_a_photo</span></button>
+<button class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 text-text-secondary dark:text-gray-300"><span class="material-symbols-outlined text-xl">mic</span></button>
+<div class="flex items-center gap-1 text-accent">
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+<span class="material-symbols-outlined text-2xl cursor-pointer">star</span>
+</div>
+<label class="flex items-center gap-2 cursor-pointer text-sm text-text-secondary dark:text-gray-400 font-medium">
+<input class="form-checkbox rounded text-warning focus:ring-warning/50" type="checkbox"/>
+                                    Flag Issue
+                                </label>
+</div>
+</div>
+</div>
+</div>
+<!-- Photo Management & E-Signature -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8">
+<div class="p-6 bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark shadow-sm">
+<h3 class="text-text-primary dark:text-white text-lg font-bold">Photo Management</h3>
+<div class="mt-4 grid grid-cols-3 gap-4">
+<div class="relative group">
+<img class="aspect-square w-full rounded-lg object-cover" data-alt="Scratched wooden floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzVAOs6Gxddg1hXzxo2OJYUr1_iqkiHyLARuA56m1XrWOFSXDsCzZEbPxldxlIQl6DWl9qpPGIXmd3NrB21tnjQJkgvN5wNojaZw5lKgRge_V3CAFo2S_cCZmbNyfI59mv0TD0ebjxrc6vMN-Uku2qcHrJJwhVpuz9EK9hvmKfY4n8QGlkji5nhSIjCKbCgH77QeZvChzlpxVOUmDa62OFehYbppGlwLPPgJuY2_ju0f2klSrtevjF7bxuDDQ4-smi31Cstx-OCco"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity rounded-lg flex items-center justify-center gap-2">
+<button class="p-2 rounded-full bg-white/20 text-white hover:bg-white/30"><span class="material-symbols-outlined text-xl">edit</span></button>
+<button class="p-2 rounded-full bg-white/20 text-white hover:bg-white/30"><span class="material-symbols-outlined text-xl">delete</span></button>
+</div>
+</div>
+<div class="relative group">
+<img class="aspect-square w-full rounded-lg object-cover" data-alt="Living room window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoi0nw-EueM9KbiSpnHsYJtAY5TBcNdReE9pw2d5mkmAXfW2D-G5dVoGNMn4_k7B0afzEqvtd3y3dzO5Ug4E1hCtIjUgRXee_lwXZ9lNMTkqDWaj_Q-vgRhTz-Br3oplvxhtPuFscMbZqm9p1ltd2kguY6xGHizueB-17cLga2Eyl3TBSAJh5RS9aM3llG1SEuFtFz_2xJeJ14tFc2935trdhmp-asBbqh_gsCaxUdTDwHF3U1DAeGRd3rvdEmmUXWcTJlsjNrs1Y"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity rounded-lg flex items-center justify-center gap-2">
+<button class="p-2 rounded-full bg-white/20 text-white hover:bg-white/30"><span class="material-symbols-outlined text-xl">edit</span></button>
+<button class="p-2 rounded-full bg-white/20 text-white hover:bg-white/30"><span class="material-symbols-outlined text-xl">delete</span></button>
+</div>
+</div>
+<a
+  href="photoupload.html"
+  class="aspect-square rounded-lg border-2 border-dashed border-border-light dark:border-border-dark flex flex-col items-center justify-center text-center text-text-secondary dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition cursor-pointer"
+>
+  <span class="material-symbols-outlined text-4xl">upload</span>
+  <p class="text-sm mt-1">Add Photos</p>
+</a>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-sm text-text-secondary dark:text-gray-400">Before / After</p>
+<div class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" id="comparison-toggle" type="checkbox"/>
+<div class="h-6 w-11 rounded-full bg-gray-200 after:absolute after:top-0.5 after:left-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition-all after:content-[''] peer-checked:bg-secondary peer-checked:after:translate-x-full peer-focus:ring-2 peer-focus:ring-secondary/50 dark:bg-gray-600"></div>
+</div>
+</div>
+</div>
+<div class="p-6 bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark shadow-sm">
+<h3 class="text-text-primary dark:text-white text-lg font-bold">E-Signature</h3>
+<p class="text-sm text-text-secondary dark:text-gray-400 mt-1">Tenant/Manager signs here to acknowledge the inspection report.</p>
+<div class="mt-4 w-full h-32 rounded-lg bg-gray-100 dark:bg-gray-700 border border-border-light dark:border-border-dark flex items-center justify-center">
+<p class="text-text-secondary dark:text-gray-500">Signature Pad</p>
+</div>
+<button class="text-sm mt-2 text-primary hover:underline">Clear Signature</button>
+</div>
+</div>
+<!-- Generate Report -->
+<div class="mt-8 p-6 bg-white dark:bg-gray-800 rounded-xl border border-border-light dark:border-border-dark shadow-sm">
+<h2 class="text-text-primary dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Generate Report</h2>
+<p class="text-text-secondary dark:text-gray-400 mt-1">Once the inspection is complete, you can generate, email, or save the final report.</p>
+<div class="mt-5 flex flex-wrap gap-4">
+<a
+  href="generatereportinspection.html"
+  class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90"
+>
+  <span class="material-symbols-outlined text-xl mr-2">picture_as_pdf</span>
+  <span class="truncate">Generate PDF</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
